@@ -38,13 +38,11 @@ A programming term discussed in the section [Definitions vs. instances](#definit
 
 #### Entity ID
 
-Part of the [*schema*](#schema) for every kind of data file. A unique identifier for the Entity you are defining in the data file.
+Part of the [*schema*](#schema) for every kind of [*entity definition*](#data-file). A unique identifier for the Entity you are defining in the data file.
 
 An **Entity ID** should be a *human-readable string*, like `pufig` or `fluffy_tuft`. If multiple data files are found with the same Entity ID when *Menagerie* loads, it will try to merge their content; see the [**Loading Content**](#) section for more info.
 
 #### Unique ID
-
-A **unique ID**, also known as a (lowercase-e) *entity ID*, is a long, random sequence that uniquely identifies an instanced entity.
 
 Unlike [*Entity IDs*](#entity-id), which are chosen by human authors, **unique IDs** are long, random sequences generated inside the game by an algorithm whenever a new entity is [instantiated](#definitions-vs-instances). A **unique ID** could also be referred to as a (lowercase-e) *entity ID*, though that would be pretty confusing.
 
