@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Loading Mods
 
 When *Menagerie* starts running, it looks for content inside a few different folders on your computer, and automatically loads anything it finds. This means that loading a new mod is as simple as dropping it into the right folder -- the game will do the rest.
