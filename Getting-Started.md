@@ -1,4 +1,4 @@
-### Loading Mods
+## Loading Mods
 
 When *Menagerie* starts running, it looks for content inside a few different folders on your computer, and automatically loads anything it finds. This means that loading a new mod is as simple as dropping it into the right folder -- the game will do the rest.
 
@@ -19,6 +19,6 @@ home/{yourname}/.steam/steamapps/common/Menagerie/
 More info on data paths in Godot is available [in the Godot docs](https://godot.readthedocs.io/en/3.0/tutorials/io/data_paths.html).
 
 
-### Writing Mods
+## Writing Mods
 
 All content in *Menagerie* starts with a [**data file**](#data-file).
